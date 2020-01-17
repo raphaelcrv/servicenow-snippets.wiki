@@ -10,5 +10,6 @@ Deliver IT Service Management on a single, cloud-based platform.
 IT Service management guide setup provem uma sequência de tarefas que ajudam na configuração 
 
 [Asset Management]()
+
 A aplicação de asset management integra aspectos fisicos, tecnologicos, contratual e financeiro
 dos ativos
