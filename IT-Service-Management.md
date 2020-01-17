@@ -10,7 +10,11 @@ IT Service management guide setup provem uma sequência de tarefas que ajudam na
 
 ## Aplicações
 
-[Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/ITSM-Performance-Analytics)
+[Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management)
 
 A aplicação de asset management integra aspectos fisicos, tecnologicos, contratual e financeiro
 dos ativos
+
+[Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/ITSM-Performance-Analytics)
+
+Servicenow Performance Analytics e uma aplicação que possibilida criar e gerenciar dashboards, relatórios baseados em KPIs e metricas, e responder perguntas chaves do negócio para ajudar aumentar a qualidade e reduzir os custos dos serviços entregues.
