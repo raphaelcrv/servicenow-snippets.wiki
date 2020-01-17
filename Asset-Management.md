@@ -1,5 +1,3 @@
-The ServiceNow® Asset Management application integrates the physical, technological, contractual, and financial aspects of information technology assets.
-
 A aplicação Asset Management (gerenciamento de ativos) integra os aspectos físico, tecnológico, contratual e financeiro das informações dos ativos.
 
 O objetivo do Asset Management:
