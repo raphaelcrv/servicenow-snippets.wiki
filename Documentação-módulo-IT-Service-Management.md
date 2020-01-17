@@ -1,13 +1,12 @@
+## Plugin instalado a nível organizacional
 
-Welcome to the servicenow-snippets wiki!
-
-Choose a category to find the help you need
-Deliver IT Service Management on a single, cloud-based platform.
-
+O plugin Business Stakeholder (com.snc.business_stakeholder) é ativado na unidade de negócio de ITSM e pode incluir todos os produtos do modulo ITSM disponibilizando acesso read-only para os usuários. Usuários que possuem roles podem visualizar e aprovar registros.
 
 ## Usando guided setup para implementar aplicações IT Service management
 
-IT Service management guide setup provem uma sequência de tarefas que ajudam na configuração 
+IT Service management guide setup provem uma sequência de tarefas que ajudam na configuração.... ....
+
+## Aplicações
 
 [Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/ITSM-Performance-Analytics)
 
