@@ -14,7 +14,7 @@ As implementações ITAM mais bem sucessididas envolveram uma variedade de pesso
 Asset management e Configuration Management Database (CMDB) estão relacionados, mas possuem diferentes objetivos. Asset Management foca em rastrear os aspectos financeiros dos ativos da empresa. 
 Configuration Management foca em construir e manter um repositório de informações relacionadas a todos os dispositivos da empresa na infraestrutura da ti
 
-#### Overview do modulo Asset Management 
+#### [Overview do modulo Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management#overview-do-modulo-asset-management-1)
 
 O modulo de Gerenciamento de ativos possui widgets mostrando informações sobre itens de configuração por fabricante, computadores por fabricantes, tipo do Configuration Item, e informações sobre o ativo de um fornecedor em especifico, também inclui um widget com relatório mostrando os ativos a serem aposentados na semana, mês e ano.
 
