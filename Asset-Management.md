@@ -71,7 +71,24 @@ Overview sobre separação por dominio e Asset Management. Separação por domin
 
 
 ## Overview do modulo Asset Management
-O modulo de Gerenciamento de ativos possui widgets mostrando informações sobre itens de configuração por fabricante, computadores por fabricantes, tipo do Configuration Item, e informações sobre o ativo de um fornecedor em especifico, também inclui um widget com relatório mostrando os ativos a serem aposentados na semana, mês e ano.
+## IT Asset Management no Mobile
+## Gerenciamento das informações do ativo
+## Asset e CI management 
+## Assets Classes
+## Ciclo de vida dos Consumables
+## Criando fixed assets
+## Criar ativos pré alocados 
+## Exemplo do processo para gerenciamento de ativos
+## Transferir pedidos para o gerenciamento de ativos
+## Criar ordem de transferência no gerenciamento de ativos
+## Linha de rastreamento do pedido
+## Stockrooms
+## Stock rules
+## ITSM Software Asset Management 
+## Organization Management 
+## Installed With Model Management
+## Separação por domínio e asset management 
+
 
 Guide:
 * Asset - Ativo
