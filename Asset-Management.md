@@ -1,3 +1,27 @@
+## Indice
+
+* [O que é Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management/_edit#oque-%C3%A9-asset-management)
+* [Overview Asset Management](#)
+* [IT Asset Management no Mobile](#)
+* [Gerenciamento das informações do ativo](#)
+* [Asset e CI management ](#)
+* [Assets Classes](#)
+* [Ciclo de vida dos Consumables](#)
+* [Criando fixed assets](#)
+* [Criar ativos pré alocados ](#)
+* [Exemplo do processo para gerenciamento de ativos](#)
+* [Transferir pedidos para o gerenciamento de ativos](#)
+* [Criar ordem de transferência no gerenciamento de ativos](#)
+* [Linha de rastreamento do pedido](#)
+* [Stockrooms](#)
+* [Stock rules](#)
+* [ITSM Software Asset Management ](#)
+* [Organization Management ](#)
+* [Installed With Model Management](#)
+* [Separação por domínio e asset management ](#)
+
+## Oque é Asset Management
+
 A aplicação Asset Management (gerenciamento de ativos) integra os aspectos físico, tecnológico, contratual e financeiro das informações dos ativos.
 
 O objetivo do Asset Management:
@@ -14,33 +38,7 @@ As implementações ITAM mais bem sucessididas envolveram uma variedade de pesso
 Asset management e Configuration Management Database (CMDB) estão relacionados, mas possuem diferentes objetivos. Asset Management foca em rastrear os aspectos financeiros dos ativos da empresa. 
 Configuration Management foca em construir e manter um repositório de informações relacionadas a todos os dispositivos da empresa na infraestrutura da ti
 
-## Indice
-
-* [Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management)
-    * [Overview Asset Management](#)
-    * [Overview Asset Management](#)
-    * [IT Asset Management no Mobile](#)
-    * [Gerenciamento das informações do ativo](#)
-    * [Asset e CI management ](#)
-    * [Assets Classes](#)
-    * [Ciclo de vida dos Consumables](#)
-    * [Criando fixed assets](#)
-    * [Criar ativos pré alocados ](#)
-    * [Exemplo do processo para gerenciamento de ativos](#)
-    * [Transferir pedidos para o gerenciamento de ativos](#)
-    * [Criar ordem de transferência no gerenciamento de ativos](#)
-    * [Linha de rastreamento do pedido](#)
-    * [Stockrooms](#)
-    * [Stock rules](#)
-    * [ITSM Software Asset Management ](#)
-    * [Organization Management ](#)
-    * [Installed With Model Management](#)
-    * [Separação por domínio e asset management ](#)
-
-***
-
-
-## [Overview Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management#overview-asset-management-1)
+## Overview Asset Management
 
 O modulo de Gerenciamento de ativos possui widgets mostrando informações sobre itens de configuração por fabricante, computadores por fabricantes, tipo do Configuration Item, e informações sobre o ativo de um fornecedor em especifico, também inclui um widget com relatório mostrando os ativos a serem aposentados na semana, mês e ano.
 
