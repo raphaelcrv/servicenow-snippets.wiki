@@ -1,4 +1,3 @@
-# IT Service Management
 Entregar o gerenciamento de TI em uma unica plataforma baseada em cloud.
 
 `https://youtu.be/z4E69Yn1YOM`
