@@ -24,22 +24,22 @@ Com os aplicativos Now Mobile e Agent Mobile é possível visualizar ativos, rep
 ### Gerenciamento das informações do ativo
 Asset management começa descobrindo informações sobre os ativos que sua organização possui.
 
-###Asset e CI management 
+### Asset e CI management 
 Asset e CI estão conectados entre si, possibilitando desde que configurado a criação de assets automaticamente uma vez que um configuration item é adicionado no cmdb, gerenciamento de consumables e aposentar ativos.
 
 ### Assets Classes
 As classes padrões para asset são Hardware, Software e consumíveis. Classes genéricas podem ser utilizadas para gerenciar uma variedade de ativos de acordo com a necessidade do negócio
 
-###Ciclo de vida dos Consumables
+### Ciclo de vida dos Consumables
 Consumables são assets que não são rastreados individualmente, mas existe um grupo para o mesmo modelo
 
-###Criando fixed assets
+### Criando fixed assets
 Fixed assets são containers com mutiplos ativos, geralmente são rastreados no nível corporativo pelo financeiro ou departamento de contas, mas pode conter ativos de ti como por exemplo hardware e software
 
-###Criar ativos pré alocados 
+### Criar ativos pré alocados 
 Um ativo pré alocado existe fisicamente porém não é um passivo financeiro
 
-###Exemplo do processo para gerenciamento de ativos
+### Exemplo do processo para gerenciamento de ativos
 A melhor formar de gerenciar ativos depende da necessidade do negócio da empresa e como está organizado.
 
 ### Transferir pedidos para o gerenciamento de ativos
@@ -48,10 +48,10 @@ Pedidos de transferência são para mover ativos entre depósitos da companhia
 ### Criar ordem de transferência no gerenciamento de ativos
 Criar uma ordem de transferencia em uma ordem para transferir de uma localização para outra
 
-##Linha de rastreamento do pedido
+## Linha de rastreamento do pedido
 Uma linha de ordem de transferencia aciona triggers, os status e informações de estoque são afetas e os ativos são atualizados. Consumables e non-consumables são rastreados de formas diferentes.
 
-##Stockrooms
+## Stockrooms
 Stockrooms são lugares que os ativos são atribuidos 
 
 ### Stock rules
