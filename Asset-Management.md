@@ -30,40 +30,43 @@ Asset e CI estão conectados entre si, possibilitando desde que configurado a cr
 ### Assets Classes
 As classes padrões para asset são Hardware, Software e consumíveis. Classes genéricas podem ser utilizadas para gerenciar uma variedade de ativos de acordo com a necessidade do negócio
 
-Ciclo de vida dos Consumables
+###Ciclo de vida dos Consumables
 Consumables são assets que não são rastreados individualmente, mas existe um grupo para o mesmo modelo
 
-Criando fixed assets
+###Criando fixed assets
 Fixed assets são containers com mutiplos ativos, geralmente são rastreados no nível corporativo pelo financeiro ou departamento de contas, mas pode conter ativos de ti como por exemplo hardware e software
 
-Criar ativos pré alocados 
+###Criar ativos pré alocados 
 Um ativo pré alocado existe fisicamente porém não é um passivo financeiro
 
-Exemplo do processo para gerenciamento de ativos
+###Exemplo do processo para gerenciamento de ativos
 A melhor formar de gerenciar ativos depende da necessidade do negócio da empresa e como está organizado.
 
-Transferir pedidos para o gerenciamento de ativos
+### Transferir pedidos para o gerenciamento de ativos
+Pedidos de transferência são para mover ativos entre depósitos da companhia
 
-Criar ordem de transferencia no gerenciamento de ativos
+### Criar ordem de transferência no gerenciamento de ativos
+Criar uma ordem de transferencia em uma ordem para transferir de uma localização para outra
 
-Linha de rastreamento do pedido
+##Linha de rastreamento do pedido
+Uma linha de ordem de transferencia aciona triggers, os status e informações de estoque são afetas e os ativos são atualizados. Consumables e non-consumables são rastreados de formas diferentes.
 
-Stockrooms
+##Stockrooms
 Stockrooms são lugares que os ativos são atribuidos 
 
-Stock rules
+### Stock rules
 As regras de estoque são definidas quando um ativo em particular chega em um armazém especifico ou atinge um limite especificado, um determinado numero deve ser transferido para outro armazém ou deve ser solicitado uma ordem de compra ao fornecedor.
 
-ITSM Software Asset Management 
+### ITSM Software Asset Management 
 As funcionalidades e recursos do gerenciamento de ativos do conjunto de ITSM podem ser ativados usando um dos plug-ins na tabela de recursos.
 
-Organization Management 
+### Organization Management 
 A aplicação Organization management possibilita de uma maneira simples executar tarefas para gerenciar ativos como atualizar usuários e adicionar fornecedores
 
-Installed With Model Management
+### Installed With Model Management
 Uma série de tipos de componentes são instalados no Model Management (Gerenciamento de Modelos), uma série de tabelas, roles, UI Polices, scripts includes, client scripts, e business rule são instaladas junto com o Asset Management.
 
-Separação por domínio e asset management 
+### Separação por domínio e asset management 
 Overview sobre separação por dominio e Asset Management. Separação por dominio possibilita você separar os dados, processos e tarefas administrativos em grupos logicos chamados dominios. Você pode controlar diversos aspectos na separação, incluindo quais usuários podem visualizar os dados e acessar.
 
 Guide:
