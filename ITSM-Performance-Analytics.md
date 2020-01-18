@@ -1,7 +1,7 @@
 Summário
 
-1. [Oque é Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/Performance-Analytics/_edit#o-que-%C3%A9-performance-analytics)
-2. [Começando com Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/Performance-Analytics/_edit#come%C3%A7ando-com-performance-analytics)
+* [Oque é Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/Performance-Analytics/_edit#o-que-%C3%A9-performance-analytics)
+* [Começando com Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/Performance-Analytics/_edit#come%C3%A7ando-com-performance-analytics)
 
 ## O que é Performance Analytics
 
