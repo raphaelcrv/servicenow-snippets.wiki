@@ -1,9 +1,9 @@
 #### Sumário
 
-* [O que é Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management/_edit#oque-%C3%A9-asset-management)
-* [Overview Asset Management](#)
-* [IT Asset Management no Mobile](#)
-* [Gerenciamento das informações do ativo](#)
+* [O que é Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management#oque-%C3%A9-asset-management)
+* [Overview Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management#overview-asset-management)
+* [IT Asset Management no Mobile](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management#it-asset-management-no-mobile)
+* [Gerenciamento das informações do ativo](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management#gerenciamento-das-informa%C3%A7%C3%B5es-do-ativo)
 * [Asset e CI management ](#)
 * [Assets Classes](#)
 * [Ciclo de vida dos Consumables](#)
