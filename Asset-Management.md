@@ -48,10 +48,10 @@ Pedidos de transferência são para mover ativos entre depósitos da companhia
 ### Criar ordem de transferência no gerenciamento de ativos
 Criar uma ordem de transferencia em uma ordem para transferir de uma localização para outra
 
-## Linha de rastreamento do pedido
+### Linha de rastreamento do pedido
 Uma linha de ordem de transferencia aciona triggers, os status e informações de estoque são afetas e os ativos são atualizados. Consumables e non-consumables são rastreados de formas diferentes.
 
-## Stockrooms
+### Stockrooms
 Stockrooms são lugares que os ativos são atribuidos 
 
 ### Stock rules
