@@ -1,4 +1,4 @@
-## Indice
+#### Sumário
 
 * [O que é Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management/_edit#oque-%C3%A9-asset-management)
 * [Overview Asset Management](#)
