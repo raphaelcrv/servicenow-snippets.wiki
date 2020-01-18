@@ -10,9 +10,9 @@ O plugin Business Stakeholder (com.snc.business_stakeholder) é ativado na unida
 
 IT Service management guide setup provem uma sequência de tarefas que ajudam na configuração de aplicações core do ITSM na sua instância servicenow, para abrir o guided setup, navegue até o Guided Setup > ITSM Guided Setup. Mas informações sobre como utilizar o guided setup, acesse [Using guided setup](https://docs.servicenow.com/bundle/newyork-platform-administration/page/administer/core-configuration/concept/guided-setup.html)
 
-##[Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management)
+## [Asset Management](https://github.com/raphaelcrv/servicenow-snippets/wiki/Asset-Management)
 A aplicação Asset Management integra os aspectos físicos, tecnológicos, contratual e financeiro
 dos ativos
 
-##[Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/ITSM-Performance-Analytics)
+## [Performance Analytics](https://github.com/raphaelcrv/servicenow-snippets/wiki/ITSM-Performance-Analytics)
 Servicenow Performance Analytics e uma aplicação que possibilida criar e gerenciar dashboards, relatórios baseados em KPIs e metricas, e responder perguntas chaves do negócio para ajudar aumentar a qualidade e reduzir os custos dos serviços entregues.
