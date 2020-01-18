@@ -1,5 +1,5 @@
 # IT Service Management
-Deliver IT Service Management on a single, cloud-based platform.
+Entregar o gerenciamento de TI em uma unica plataforma baseada em cloud.
 
 ## Plugin instalado a nível organizacional
 
