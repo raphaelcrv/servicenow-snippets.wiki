@@ -1,6 +1,8 @@
 # IT Service Management
 Entregar o gerenciamento de TI em uma unica plataforma baseada em cloud.
 
+`https://youtu.be/z4E69Yn1YOM`
+
 ## Plugin instalado a nível organizacional
 
 O plugin Business Stakeholder (com.snc.business_stakeholder) é ativado na unidade de negócio de ITSM e pode aproveitado por todos os produtos do modulo ITSM. Os produtos com acesso somente leitura possibilitam os usuários com esse role visualizar e aprovar registros a nível de produto
