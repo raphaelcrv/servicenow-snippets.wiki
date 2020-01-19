@@ -4,7 +4,7 @@
 * [IT Business Management](#)
 * [Software Asset Management](#)
 * [Security Operations](#)
-* [Governance, Risk, and Compliance](#)
+* [Governance, Risk, and Compliance](https://github.com/raphaelcrv/servicenow-snippets/wiki/Governance,-Risk,-and-Compliance)
 * [Customer Service Management](#)
 * [Field Service Management](#)
 * [HR Service Delivery](#)
